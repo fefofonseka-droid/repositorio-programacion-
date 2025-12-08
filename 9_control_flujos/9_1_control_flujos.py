@@ -1,0 +1,1 @@
+nombre:list(str)=["ana","luis","jose"]
