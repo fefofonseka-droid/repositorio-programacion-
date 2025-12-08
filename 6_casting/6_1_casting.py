@@ -1,9 +1,7 @@
-precio:str=input("ingrese el precio del producto")
+precio: str = input("ingrese el precio del producto")
 print(type(precio))
-precio(type(precio))
+print(type(precio))
 
-inpuesto:"10"
-impuesto=int(inpuesto)
+impuesto: int = int("10")
 
-descuento= "2.5"
-descuento= float(descuento)
+descuento = float("2.5")
